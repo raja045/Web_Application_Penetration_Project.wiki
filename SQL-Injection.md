@@ -20,9 +20,11 @@ To list the Databases.
 To list the Tables in columns.
 
 ### PROOF OF CONCEPT:
-<img width="996" alt="Sql1" src="https://github.com/raja045/Web_Application_Penetration_Project/assets/94227376/e612da21-8ab9-4406-b7db-6996565ccc85">
 
-<img width="1120" alt="SQL2" src="https://github.com/raja045/Web_Application_Penetration_Project/assets/94227376/f3b4a7a5-8035-467a-8c37-17eea1334456">
+<img width="996" alt="Sql1" src="https://github.com/raja045/Web_Application_Penetration_Project/assets/94227376/4918f21b-b384-4252-96e2-58a4a2516cf6">
+
+<img width="1120" alt="SQL2" src="https://github.com/raja045/Web_Application_Penetration_Project/assets/94227376/bcc71456-c0e1-4e8e-b066-05d163b2d23f">
+
 
 
 ### IMPACT :
